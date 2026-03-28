@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Vaishnavi!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@1,600&family=Caveat:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- LOADING SCREEN -->
+    <div id="loading-screen">
+        <div class="heart-loader"></div>
+        <p class="loading-text">Loading My Love...</p>
+    </div>
+
+    <!-- THEME TOGGLE (Night / Day) -->
+    <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round">
+                <span class="icon-sun">☀️</span>
+                <span class="icon-moon">🌙</span>
+            </div>
+        </label>
+    </div>
+
+    <!-- Background particles -->
+    <div id="particles"></div>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <header class="hero clay-card slide-up">
+            <h1 class="title">Happy Birthday,<br><span class="highlight">Vaishnavi!</span></h1>
+            <p class="subtitle">Sorry for not meeting you on your birthday, but I made this little collection for us to
+                look
+                back on some of my favorite memories.</p>
+        </header>
+
+        <!-- Counter Section -->
+        <section class="counter-section fade-in" style="--delay: 0.2s">
+            <h2 class="counter-title">Time We've Spent Together</h2>
+            <div class="clay-card counter-card">
+                <div class="time-box inner-clay"><span id="days">378</span><small>Days</small></div>
+                <div class="time-box inner-clay"><span id="hours">11</span><small>Hours</small></div>
+                <div class="time-box inner-clay"><span id="minutes">06</span><small>Minutes</small></div>
+                <div class="time-box inner-clay"><span id="seconds">50</span><small>Seconds</small></div>
+            </div>
+            <p class="counter-caption">...and countless more to come! ❤️</p>
+        </section>
+
+        <!-- Gallery Section (7 Photos) with 3D Flip cards -->
+        <section class="gallery">
+            <!-- Photo 1 -->
+            <div class="flip-card fade-in" style="--delay: 0.1s">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front clay-card photo-card">
+                        <div class="photo-wrapper inner-clay">
+                            <img src="assets/yes or.jpeg" alt="Memory 1" class="photo" id="img1">
+                            <div class="photo-overlay">Hover to Read</div>
+                        </div>
+                        <h3 class="caption">Our Sweetest Moments</h3>
+                    </div>
+                    <div class="flip-card-back clay-card">
+                        <p class="handwriting">I remember this day so clearly. A perfect moment carved in time, just for
+                            the two of us.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 2 -->
+            <div class="flip-card fade-in" style="--delay: 0.2s">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front clay-card photo-card">
+                        <div class="photo-wrapper inner-clay">
+                            <img src="assets/yes.jpeg" alt="Memory 2" class="photo" id="img2">
+                            <div class="photo-overlay">Hover to Read</div>
+                        </div>
+                        <h3 class="caption">Cozy Days</h3>
+                    </div>
+                    <div class="flip-card-back clay-card">
+                        <p class="handwriting">Warm cups and even warmer hugs. The simple days with you are my absolute
+                            favorite.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 3 -->
+            <div class="flip-card fade-in" style="--delay: 0.3s">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front clay-card photo-card">
+                        <div class="photo-wrapper inner-clay">
+                            <img src="assets/m6.jpg" alt="Memory 3" class="photo" id="img3">
+                            <div class="photo-overlay">Hover to Read</div>
+                        </div>
+                        <h3 class="caption">Adventures Together</h3>
+                    </div>
+                    <div class="flip-card-back clay-card">
+                        <p class="handwriting">With you, every place in the world feels like a beautiful magical
+                            adventure.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 4 -->
+            <div class="flip-card fade-in" style="--delay: 0.4s">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front clay-card photo-card">
+                        <div class="photo-wrapper inner-clay">
+                            <img src="assets/m2.jpg" alt="Memory 4" class="photo" id="img4">
+                            <div class="photo-overlay">Hover to Read</div>
+                        </div>
+                        <h3 class="caption">Just Us</h3>
+                    </div>
+                    <div class="flip-card-back clay-card">
+                        <p class="handwriting">I could spend an eternity in your arms and it still wouldn't be enough.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 5 -->
+            <div class="flip-card fade-in" style="--delay: 0.5s">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front clay-card photo-card">
+                        <div class="photo-wrapper inner-clay">
+                            <img src="assets/m3.jpg" alt="Memory 5" class="photo" id="img5">
+                            <div class="photo-overlay">Hover to Read</div>
+                        </div>
+                        <h3 class="caption">Laughing endlessly</h3>
+                    </div>
+                    <div class="flip-card-back clay-card">
+                        <p class="handwriting">Your laugh is officially my favorite sound in the universe.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 6 -->
+            <div class="flip-card fade-in" style="--delay: 0.6s">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front clay-card photo-card">
+                        <div class="photo-wrapper inner-clay">
+                            <img src="assets/m5.jpg" alt="Memory 6" class="photo" id="img6">
+                            <div class="photo-overlay">Hover to Read</div>
+                        </div>
+                        <h3 class="caption">Perfect Evenings</h3>
+                    </div>
+                    <div class="flip-card-back clay-card">
+                        <p class="handwriting">Watching sunsets and dreaming under the stars, right next to you.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 7 -->
+            <div class="flip-card wide-card-desktop fade-in" style="--delay: 0.7s">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front clay-card photo-card wide-front">
+                        <div class="photo-wrapper inner-clay">
+                            <img src="assets/special.jpg" alt="Memory 7" class="photo" id="img7">
+                            <div class="photo-overlay">Hover to Read</div>
+                        </div>
+                        <h3 class="caption">To my panda!</h3>
+                    </div>
+                    <div class="flip-card-back clay-card">
+                        <p class="handwriting">I promise to always hold your hand, make you smile, and love you forever
+                            unconditionally be happy and don't be scared. Happy Birthday, my whole world!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3D Interactive Envelope Section -->
+        <section class="envelope-section fade-in" style="--delay: 0.8s">
+            <h2 class="letter-title">A Letter from my side ...</h2>
+            <div class="envelope-container" id="envelope-container">
+                <div class="envelope"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-front"></div>
+                <div class="letter">
+                    <h3 class="handwriting">My Dearest Vaishnavi,</h3>
+                    <p class="handwriting">Happiest of birthdays to the love of my life.Recover fast and i want to hug
+                        you more
+                        and by my birthday try to recover fast we will spend some time together. Thank you for
+                        tolerating me and making me the happiest person
+                        ever.</p>
+                    <p class="handwriting" style="text-align: right; margin-top: 10px;">- kundan, Yours ❤️</p>
+                </div>
+                <div class="heart-seal" id="heart-seal">❤️</div>
+            </div>
+            <p class="envelope-instruction">Tap the envelope to open</p>
+        </section>
+
+        <!-- Footer / Interactive Section -->
+        <footer class="clay-card message-card fade-in" style="--delay: 0.9s">
+            <h2 class="heart-pulse">❤️</h2>
+            <p>Tap the button for a suprise!</p>
+            <button class="clay-btn" id="surpriseBtn">Click for a Surprise!</button>
+        </footer>
+    </main>
+
+    <!-- Modal for viewing images full screen -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content clay-card">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <div class="inner-clay modal-img-wrapper">
+                <img src="" id="fullImage" alt="Full screen memory">
+            </div>
+        </div>
+    </div>
+
+    <!-- Celebration Canvas -->
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
